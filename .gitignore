@@ -1,0 +1,21 @@
+.DS_Store
+
+# Generated packages and local preparation output do not belong in this tap.
+build/
+*.app/
+*.dmg
+*.zip
+*.pkg
+*.xcarchive/
+preparation-report.json
+release.local.json
+
+# Credentials stay in the local keychain or approved CI secret storage.
+.env
+.env.*
+*.p12
+*.p8
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile

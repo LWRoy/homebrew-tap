@@ -1,0 +1,28 @@
+# Local template only. Generate a candidate with tools/Release/PrepareHomebrewTap.py.
+# No signing, notarization, download, install or publishing is performed.
+cask "justwindow" do
+  version @@VERSION@@
+  sha256 @@SHA256@@
+
+  url @@DOWNLOAD_URL@@
+  name "JustWindow"
+  desc "Native taskbar and window manager"
+  homepage @@HOMEPAGE@@
+
+  livecheck do
+    url @@APPCAST_URL@@
+    strategy :sparkle
+  end
+
+@@AUTO_UPDATES@@  depends_on arch: :arm64
+  depends_on macos: :sonoma
+
+  app "JustWindow.app"
+
+  uninstall quit: "cn.geofftools.justwindow"
+
+  zap trash: [
+    "~/Library/Application Support/JustWindow/Production/cn.geofftools.justwindow",
+    "~/Library/Preferences/cn.geofftools.justwindow.plist",
+  ]
+end
