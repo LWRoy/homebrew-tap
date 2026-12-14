@@ -1,6 +1,6 @@
 cask "justwindow" do
-  version "1.3.10,46"
-  sha256 "325595c8a97249acb0978b749d0a16e76f5f23848a1e3b04a7ad5332d82ec515"
+  version "1.3.11,47"
+  sha256 "ff2e28ca58cc1d3a971d10ff6bbe79f22db719e5a35a95feb914c5fc32b3f4fd"
 
   url "https://app.geofftools.cn/justwindow/downloads/justwindow-#{version.csv.first}-arm64.dmg"
   name "JustWindow"
