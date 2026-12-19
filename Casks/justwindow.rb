@@ -12,8 +12,8 @@ class JustWindowDownloadStrategy < CurlDownloadStrategy
 end
 
 cask "justwindow" do
-  version "1.3.11,47"
-  sha256 "ff2e28ca58cc1d3a971d10ff6bbe79f22db719e5a35a95feb914c5fc32b3f4fd"
+  version "1.3.12,48"
+  sha256 "c5dcc6ac3ac5696396aec401cbcb406fee72fd651b2821871eaeedac0a1c7322"
 
   url "https://github.com/LWRoy/justwindow/releases/download/v#{version.csv.first}/justwindow-#{version.csv.first}-arm64.dmg",
       using: JustWindowDownloadStrategy
